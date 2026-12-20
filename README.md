@@ -66,7 +66,10 @@ The order matters: preserve, publish a reproducer, wait out the rebuttal window,
 
 ## Status
 
-Draft. Not legal advice. The text has been engineered to survive obvious attacks and it has not been tested in any court. If you plan to enforce it, have a lawyer read PART I first.
+The text is stable and versioned. It has not been reviewed by counsel and has not been tested in court. That is what "not counsel-reviewed" means here — not that it is legally inert. Copyright exists on fixation, and a copyright holder may license on any terms it chooses without a lawyer, a registration, or a notary. A lawyer changes whether a term survives an attack, not whether the grant exists.
+
+If you intend to enforce it, have counsel read Part I first.
+
 
 ## License of this repository
 
