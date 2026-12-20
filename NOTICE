@@ -1,0 +1,24 @@
+AGPLNA-3.1 — NOTICE
+
+Copyright (c) 2026 StarsailsClover. All rights reserved except as expressly
+granted in LICENSE.
+
+Designated addresses, for LICENSE §10.1:
+
+  Licensing, notifications under §6.5, rebuttals under §6.2 and §13.4:
+      <dmca@example.com>                            [REPLACE BEFORE RELEASE]
+
+  Legal process:
+      <address>                                     [REPLACE BEFORE RELEASE]
+
+  Security and coordinated disclosure:
+      see SECURITY.md in the repository, if present.
+
+Machine-readable reservation of rights (LICENSE §5.3):
+
+  tdm-reservation: 1
+  tdm-policy: https://github.com/StarsailsClover/AGPL-NoAnthropic/blob/main/POLICY.md
+  SPDX-License-Identifier: LicenseRef-AGPLNA-3.1
+
+Copies distributed under the earlier identifier LicenseRef-AGPLNC-3.0
+remain governed by the text they carried. See CHANGELOG.md.
